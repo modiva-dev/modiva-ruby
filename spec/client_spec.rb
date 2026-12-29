@@ -4,7 +4,7 @@ require "spec_helper"
 
 RSpec.describe Modiva::Client do
   let(:api_key) { "sk_test_abc123" }
-  let(:base) { "https://api.modiva.ai/api/v1" }
+  let(:base) { "https://modiva.ai/api/sdk/api/v1" }
   let(:client) { described_class.new(api_key: api_key) }
 
   describe "configuration" do

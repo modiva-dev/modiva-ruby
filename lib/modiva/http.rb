@@ -14,7 +14,7 @@ module Modiva
   #
   # @api private
   class HTTP
-    DEFAULT_BASE_URL = "https://api.modiva.ai"
+    DEFAULT_BASE_URL = "https://modiva.ai/api/sdk"
     DEFAULT_TIMEOUT = 30
     DEFAULT_MAX_RETRIES = 2
     MAX_BACKOFF = 8.0

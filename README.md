@@ -36,7 +36,7 @@ modiva = Modiva::Client.new(api_key: "sk_live_...")
 | Option        | Default                   | Env var           |
 |---------------|---------------------------|-------------------|
 | `api_key`     | —                         | `MODIVA_API_KEY`  |
-| `base_url`    | `https://api.modiva.ai`   | `MODIVA_BASE_URL` |
+| `base_url`    | `https://modiva.ai/api/sdk`   | `MODIVA_BASE_URL` |
 | `timeout`     | `30` (seconds)            | —                 |
 | `max_retries` | `2`                       | —                 |
 
